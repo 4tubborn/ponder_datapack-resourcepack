@@ -1,0 +1,6 @@
+{
+    "parent": "wireframe:item/wireframe_template",
+    "textures": {
+        "0": "ponder:item/white_outline"
+    }
+}
