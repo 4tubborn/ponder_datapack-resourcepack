@@ -1,1 +1,3 @@
 *.zip
+/.beet_cache/
+/build/

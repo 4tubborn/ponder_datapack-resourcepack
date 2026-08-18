@@ -1,0 +1,17 @@
+{
+  "author": "4tubborn",
+  "description": "Ponder Resource Pack with Outline & Icons",
+  "resource_pack": {
+    "zipped": true,
+    "name": "Ponder Resource Pack {{ version }}",
+    "load": ["."]
+  },
+  "pipeline": [
+    "beet.contrib.minify_json",
+    "beet.contrib.render"
+  ],
+  "meta": {
+    "version": "v0.1.2"
+  },
+  "output": "build"
+}

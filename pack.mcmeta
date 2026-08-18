@@ -1,9 +1,17 @@
 {
     "pack": {
-        "min_format": 1,
+        "min_format": 55,
         "max_format": 1145,
         "pack_format": 1145,
-        "supported_formats": [1,1145],
-        "description": "Ponder Resource Pack For Outline & Icons"
+        "supported_formats": [55,1145],
+        "description": ""
+    },
+    "overlays": {
+        "entries": [
+            {
+                "directory": "1.21.5",
+                "formats": [55,55]
+            }
+        ]
     }
 }
